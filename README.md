@@ -1,2 +1,4 @@
 # alu-m
-A 64-bit ALU (Arithmetic-Logic Unit) simulator and lightweight C math library. 
+A lightweight, software-simulated **64-bit Arithmetic Logic Unit (ALU)** written in C. Built using standard fixed-width integers (`<stdint.h>`), `alu-m` provides hardware-style arithmetic, bitwise operations, and advanced math.
+
+*******Work In Progress*******
